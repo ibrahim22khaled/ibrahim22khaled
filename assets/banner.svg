@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Ibrahim Khaled, mobile engineer. React Native now. Flutter before. Shipped on both.">
+  <style>
+    .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+    .h{font-weight:800;font-size:64px;letter-spacing:-2px}
+    .s{font-weight:500;font-size:22px}
+    .n{font-weight:700;font-size:19px}
+    .m{font-weight:400;font-size:14px}
+    .line{opacity:0;animation:in .7s cubic-bezier(.2,.8,.2,1) forwards}
+    .l1{animation-delay:.2s}.l2{animation-delay:.9s}.l3{animation-delay:1.6s}.l4{animation-delay:2.4s}
+    @keyframes in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+    .phone{opacity:0;animation:rise .9s cubic-bezier(.2,.8,.2,1) .3s forwards}
+    @keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+    .row{opacity:0;animation:pop .45s cubic-bezier(.2,.9,.3,1.2) forwards}
+    .r1{animation-delay:1.3s}.r2{animation-delay:1.6s}.r3{animation-delay:1.9s}.r4{animation-delay:2.2s}.r5{animation-delay:2.5s}
+    @keyframes pop{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+    .sun{transform-origin:1010px 120px;animation:breathe 6s ease-in-out infinite}
+    @keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+    .cursor{animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    .live{animation:ping 1.8s ease-out infinite;transform-origin:92px 356px}
+    @keyframes ping{0%{transform:scale(1);opacity:.9}100%{transform:scale(2.6);opacity:0}}
+    @media (prefers-reduced-motion:reduce){.line,.phone,.row{animation:none;opacity:1}.sun,.cursor,.live{animation:none}}
+  </style>
+
+  <rect width="1200" height="420" rx="28" fill="#0F1A30"/>
+  <circle class="sun" cx="1010" cy="120" r="150" fill="#FFC83A"/>
+
+  <g class="t" fill="#E9EDF5">
+    <text class="h line l1" x="80" y="130">React Native now.</text>
+    <text class="h line l2" x="80" y="206" fill="#8FA2FF">Flutter before.</text>
+    <text class="h line l3" x="80" y="282">Shipped on both<tspan class="cursor" fill="#FFC83A">_</tspan></text>
+    <g class="line l4">
+      <circle class="live" cx="92" cy="356" r="7" fill="#45D6C4"/>
+      <circle cx="92" cy="356" r="7" fill="#45D6C4"/>
+      <text class="s" x="112" y="363" fill="#9AA6BF">Ibrahim Khaled, mobile engineer at PurePath</text>
+    </g>
+  </g>
+
+  <g class="phone">
+    <rect x="850" y="44" width="262" height="420" rx="40" fill="#131C30" stroke="#E9EDF5" stroke-width="4"/>
+    <rect x="943" y="62" width="76" height="20" rx="10" fill="#E9EDF5"/>
+    <g class="t">
+      <g class="row r1"><rect x="874" y="104" width="42" height="42" rx="11" fill="#2343F2"/><text class="n" x="889" y="132" fill="#fff">P</text><text class="n" x="930" y="122" fill="#E9EDF5">PurePath</text><text class="m" x="930" y="141" fill="#9AA6BF">React Native</text></g>
+      <g class="row r2"><rect x="874" y="164" width="42" height="42" rx="11" fill="#0B8F80"/><text class="n" x="889" y="192" fill="#fff">B</text><text class="n" x="930" y="182" fill="#E9EDF5">Balance Labs</text><text class="m" x="930" y="201" fill="#9AA6BF">Flutter</text></g>
+      <g class="row r3"><rect x="874" y="224" width="42" height="42" rx="11" fill="#FFC83A"/><text class="n" x="887" y="252" fill="#0F1A30">M</text><text class="n" x="930" y="242" fill="#E9EDF5">Mock Meet</text><text class="m" x="930" y="261" fill="#9AA6BF">Flutter</text></g>
+      <g class="row r4"><rect x="874" y="284" width="42" height="42" rx="11" fill="#7A5CFA"/><text class="n" x="889" y="312" fill="#fff">A</text><text class="n" x="930" y="302" fill="#E9EDF5">Awa2el</text><text class="m" x="930" y="321" fill="#9AA6BF">Flutter</text></g>
+      <g class="row r5"><rect x="874" y="344" width="42" height="42" rx="11" fill="#26334F"/><text class="n" x="886" y="372" fill="#fff">W</text><text class="n" x="930" y="362" fill="#E9EDF5">Al Wekala</text><text class="m" x="930" y="381" fill="#9AA6BF">Flutter</text></g>
+    </g>
+  </g>
+</svg>
